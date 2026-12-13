@@ -95,6 +95,11 @@ void task_two() {
 */
 
 void kernel_main(void) {
+
+    pmm_init();
+print_number(alloc_page());
+print("\n");
+
     print("Hello m OS! \n heyy its me");
     print(" This is a test.");
 
