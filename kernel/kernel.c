@@ -106,6 +106,11 @@ print("\n");
     pic_init();
     interrupt_table_init();
     paging_init();
+    int a = kmalloc(16), b = kmalloc(16);
+print("\n"); print_number(b - a);
+kfree(a); kfree(b);
+print(kmalloc(40) == a ? " merge ok" : " merge FAIL");
+print(kmalloc(4096) == -1 ? " limit ok" : " limit FAIL");
     pit_init(); 
 
     /*
